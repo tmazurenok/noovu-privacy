@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>noovu — Support</title>
+<style>
+  :root {
+    --ground: #EEF2F7;
+    --card: #FFFFFF;
+    --ink: #1D2430;
+    --ink-2: #5C6B80;
+    --accent: #4A6C9B;
+    --rule: #D8E0EA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #15171C;
+      --card: #1E222A;
+      --ink: #E7ECF3;
+      --ink-2: #97A1B2;
+      --accent: #8FB0D9;
+      --rule: #2C323C;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1.25rem 4rem;
+    background: var(--ground);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: clamp(1.5rem, 5vw, 3rem);
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.01em; }
+  .updated { color: var(--ink-2); font-size: .9rem; margin: 0 0 2rem; }
+  h2 {
+    font-size: 1.05rem; margin: 2.25rem 0 .6rem;
+    color: var(--accent); letter-spacing: .01em;
+  }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  strong { font-weight: 650; }
+  a { color: var(--accent); }
+  footer { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>noovu — Support</h1>
+  <p class="updated">A private cycle and medication tracker for iPhone</p>
+
+  <p>Something not working, or something you wish worked differently? Write to
+  <a href="mailto:noovu@iiooio.com">noovu@iiooio.com</a>. One person reads that address,
+  and answers as soon as she can.</p>
+
+  <p>Please say which iPhone and which iOS version you are on, and what you expected to
+  happen. Never send screenshots of anything you would rather keep private — noovu is
+  designed so that nobody else ever sees your history, and support is no exception.</p>
+
+  <h2>Bringing your history in</h2>
+  <p>noovu can read what you already have. In <strong>Settings → Import</strong>:</p>
+  <ul>
+    <li><strong>Apple Health</strong> — period days and spotting already stored on your
+    phone, whatever app put them there.</li>
+    <li><strong>Clue</strong> — request your data export from Clue, unzip it, and pick the
+    <code>measurements.json</code> file.</li>
+  </ul>
+  <p>Importing only adds days you do not already have, so running it twice changes nothing.</p>
+
+  <h2>Moving to a new phone</h2>
+  <p>Use <strong>Settings → Backup → Back up everything</strong> on the old phone, save the
+  file wherever you keep files, and use <strong>Restore from a backup</strong> on the new
+  one. The backup carries your history, your events with their colours, and your
+  medications with their schedules.</p>
+  <p>The CSV export is a different thing: it is a readable copy to keep or show a doctor,
+  and it cannot restore the app.</p>
+
+  <h2>Reminders are not arriving</h2>
+  <p>Check <strong>Settings → Notifications → noovu</strong> on your iPhone, and that the
+  medication itself has reminders switched on with a time set. A medication scheduled by
+  cycle day only reminds you on the days it is actually due, so quiet days are normal.</p>
+
+  <h2>Your data</h2>
+  <p>Everything stays on your phone. There is no account and no server, and the app
+  contains no networking code at all. Deleting noovu deletes its data — take a backup
+  first if you want to keep it. Anything noovu wrote into Apple Health stays in Health,
+  and is removed there, under Health's own controls.</p>
+  <p>The full <a href="./">privacy policy</a> has the details.</p>
+
+  <footer>Tatiana Mazurenok, Czech Republic</footer>
+</main>
+</body>
+</html>
