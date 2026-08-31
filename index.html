@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>noovu — Privacy Policy</title>
+<style>
+  :root {
+    --ground: #EEF2F7;
+    --card: #FFFFFF;
+    --ink: #1D2430;
+    --ink-2: #5C6B80;
+    --accent: #4A6C9B;
+    --rule: #D8E0EA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #15171C;
+      --card: #1E222A;
+      --ink: #E7ECF3;
+      --ink-2: #97A1B2;
+      --accent: #8FB0D9;
+      --rule: #2C323C;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1.25rem 4rem;
+    background: var(--ground);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: clamp(1.5rem, 5vw, 3rem);
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.01em; }
+  .updated { color: var(--ink-2); font-size: .9rem; margin: 0 0 2rem; }
+  h2 {
+    font-size: 1.05rem; margin: 2.25rem 0 .6rem;
+    color: var(--accent); letter-spacing: .01em;
+  }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  strong { font-weight: 650; }
+  a { color: var(--accent); }
+  footer { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>noovu — Privacy Policy</h1>
+  <p class="updated">Last updated: 30 August 2026</p>
+
+  <p>noovu is a private cycle and medication tracker. It was built for one purpose: to let
+  you keep track of your own body on your own phone. It is not a service, and there is
+  nothing on the other end of it.</p>
+
+  <h2>The short version</h2>
+  <p><strong>noovu collects nothing.</strong> The app has no servers, no accounts, no
+  analytics, no advertising, and no third-party components. It contains no networking code
+  at all, so it cannot send your data anywhere, to us or to anyone else. Everything you
+  enter stays in the app's private storage on your device.</p>
+  <p>The developer never receives, sees, or stores any of your information.</p>
+
+  <h2>What the app stores on your device</h2>
+  <ul>
+    <li>Days you mark as menstruation, and bleeding intensity when it comes from an import</li>
+    <li>Symptom events you log, and the event types you create</li>
+    <li>Medications you add: name, schedule, reminder time, colour</li>
+    <li>Days you mark a medication as taken, with the time of the tap</li>
+    <li>Your app settings</li>
+  </ul>
+  <p>This information is stored only in noovu's private storage on your device.</p>
+
+  <h2>Apple Health</h2>
+  <p>Apple Health integration is optional and switched off until you turn it on.</p>
+  <ul>
+    <li><strong>Reading</strong> happens only when you tap an import action, and only for
+    menstrual flow and spotting, so your existing history can be brought into the app.</li>
+    <li><strong>Writing</strong> happens only while <em>Sync to Apple Health</em> is on.
+    noovu mirrors your period days and those symptoms that have a matching Health category,
+    and it only ever modifies or deletes samples that noovu itself wrote.</li>
+  </ul>
+  <p>Both directions require your explicit permission, which iOS asks for separately and
+  which you can withdraw at any time in the Health app under Sources. Health data is never
+  used for advertising, marketing, or any purpose other than showing you your own records.</p>
+
+  <h2>Notifications</h2>
+  <p>Medication reminders are scheduled locally by your device. No notification is sent
+  through any server, and no reminder content leaves your phone.</p>
+
+  <h2>Backups</h2>
+  <p>Like any app's data, noovu's storage is included in your device's regular backups if
+  you use them — iCloud Backup or an encrypted backup to your computer. This is deliberate:
+  it is what allows your history to survive moving to a new phone. Those backups are made
+  and protected by Apple under your own Apple Account settings, and you can exclude backups
+  entirely in iOS settings. noovu itself never uploads anything.</p>
+
+  <h2>Exporting your data</h2>
+  <p><strong>Settings → Export all data (CSV)</strong> produces a file containing everything
+  you have logged, and hands it to the standard iOS share sheet. Where that file then goes is
+  entirely your choice. Once you have shared it somewhere, that copy is outside the app and
+  this policy no longer governs it.</p>
+
+  <h2>Keeping and deleting your data</h2>
+  <p>Your data stays on your device for as long as you keep the app. Deleting noovu deletes
+  its stored data with it. Anything noovu previously wrote to Apple Health remains in Health,
+  where you can review and delete it yourself.</p>
+  <p>Because nothing is ever transmitted, there is no remote copy to request, correct, or
+  erase — you already hold the only copy, and the export gives you a portable version of it
+  whenever you want one.</p>
+
+  <h2>Children</h2>
+  <p>noovu is intended for adults tracking their own health. It is not directed at children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be published at this address with a new
+  date at the top. Material changes will also be noted in the app's release notes.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or about the app:
+  <a href="mailto:noovu.app@gmail.com">noovu.app@gmail.com</a></p>
+
+  <footer>Tatiana Mazurenok, Czech Republic</footer>
+</main>
+</body>
+</html>
